@@ -1,0 +1,60 @@
+/* Chapter 6 study set: Building the Offer (Nintendo).
+   Written for self-study from the chapter text. These are practice items, not exam or quiz items. */
+registerChapter({
+  id: "ch06",
+  sections: {
+    "6.1": "The company: Nintendo",
+    "6.2": "What a company offers",
+    "6.3": "Services and experiences",
+    "6.4": "Brands",
+    "6.5": "Developing new products",
+    "6.6": "How products spread and age",
+    "6.7": "Safety, IP, and warranties"
+  },
+  cards: [
+    { id: "c01", s: "6.2", term: "Product", def: "Anything offered to a market to meet a need or want: a physical good, a service, an experience, or a mix." },
+    { id: "c02", s: "6.2", term: "Total product", def: "Four layers: the generic product (the basic thing), the expected product (what buyers take for granted), the augmented product (beyond what buyers expect), and the potential product (everything that could still be added)." },
+    { id: "c03", s: "6.2", term: "Convenience, shopping, specialty, unsought products", def: "Convenience: bought often with little effort. Shopping: compared on quality, price, and style. Specialty: buyers make a special effort to get them. Unsought: buyers don't think of buying until prompted." },
+    { id: "c04", s: "6.2", term: "Performance vs. conformance quality", def: "Performance quality is how well a product does its job. Conformance quality is freedom from defects, delivering the promised performance every time." },
+    { id: "c05", s: "6.2", term: "Feature fatigue", def: "Buyers choose products with many features in the store but are less satisfied with them after use." },
+    { id: "c06", s: "6.2", term: "Product line; line filling; line stretching", def: "A product line is a group of closely related products sold to similar buyers through similar outlets. Filling lengthens it within its range; stretching goes beyond the range at the top or bottom." },
+    { id: "c07", s: "6.2", term: "Product portfolio; width; depth", def: "The portfolio (product mix) is all of a company's lines. Width is the number of lines; depth is the number of versions within each." },
+    { id: "c08", s: "6.2", term: "Modernize, feature, prune", def: "Ways to manage a line: update its technology or look, feature a few items to draw buyers to the rest, and prune items that sell too little." },
+    { id: "c09", s: "6.3", term: "Service", def: "An act or use that someone will pay for. Classic traits: intangibility, inseparability, variability, and perishability." },
+    { id: "c10", s: "6.3", term: "Service-profit chain", def: "Support and training for employees lead to satisfied, productive employees, who deliver better service, which builds customer loyalty and profits." },
+    { id: "c11", s: "6.3", term: "Service recovery", def: "Fixing a service problem quickly and fairly." },
+    { id: "c12", s: "6.4", term: "Brand; brand equity", def: "A brand is a name, symbol, design, or other feature that identifies one seller's goods and sets them apart. Brand equity is the brand's worth in itself, beyond the product." },
+    { id: "c13", s: "6.4", term: "Manufacturer's brand vs. store brand", def: "A manufacturer's brand is owned by its maker; a store brand (private label) is owned by a retailer." },
+    { id: "c14", s: "6.4", term: "Licensing; co-branding", def: "Licensing lets a company use another's names or characters for a fee. Co-branding puts two companies' brands on one product." },
+    { id: "c15", s: "6.4", term: "Line extension vs. brand extension", def: "A line extension adds versions in a category where the brand already sells. A brand extension carries the name into a new category." },
+    { id: "c16", s: "6.5", term: "Harbingers of failure", def: "Customers whose past purchases ran toward products later discontinued. Rising early sales to them are a warning sign for a new product." },
+    { id: "c17", s: "6.5", term: "Stage-Gate system", def: "A development process in stages; at each gate managers decide whether to continue, change course, or stop." },
+    { id: "c18", s: "6.5", term: "Lead users", def: "Customers who face a need months or years before most of the market and gain enough from solving it to build their own solution." },
+    { id: "c19", s: "6.5", term: "Concept; concept testing", def: "A concept is a detailed version of an idea described in the buyer's terms. Concept testing asks target buyers whether they understand it, believe it, want it, and would buy it at the stated price." },
+    { id: "c20", s: "6.5", term: "House of quality", def: "A chart laying out what customers want, in their own words, against the engineering characteristics that deliver it." },
+    { id: "c21", s: "6.5", term: "Standard, controlled, simulated test markets", def: "Standard: sell in a few cities with the full program. Controlled: a tracked panel of stores. Simulated: ads and a mock shelf, then a callback to measure repeat buying." },
+    { id: "c22", s: "6.5", term: "Minimum viable product", def: "The simplest version that can test whether customers want something, released early so the company can learn in short cycles." },
+    { id: "c23", s: "6.5", term: "Trial rate; repeat rate", def: "The share of target buyers who try a new product, and the share of triers who buy it again." },
+    { id: "c24", s: "6.6", term: "Characteristics that speed adoption", def: "Relative advantage, compatibility, complexity (lower is faster), trialability, and observability (Rogers 1962)." },
+    { id: "c25", s: "6.6", term: "Market pioneer vs. early leader", def: "The pioneer is first into a market; early leaders enter later and often end up as the leaders." },
+    { id: "c26", s: "6.6", term: "Product life cycle", def: "A product's sales and profits over its life: introduction, growth, maturity, and decline." },
+    { id: "c27", s: "6.6", term: "Fad, fashion, style", def: "A fad rises and fades fast, a fashion more slowly, and a style can pass in and out of favor for generations." },
+    { id: "c28", s: "6.7", term: "Strict liability", def: "An injured buyer need not prove carelessness, only that the product was defective and caused the harm." },
+    { id: "c29", s: "6.7", term: "Patent, trademark, copyright", def: "A patent protects an invention for a limited term; a trademark protects names and signs and can last indefinitely with use; copyright protects original expression for a fixed term." },
+    { id: "c30", s: "6.7", term: "Express vs. implied warranty", def: "An express warranty is stated by the seller. An implied warranty promises a product does its ordinary job even if nothing is said." }
+  ],
+  questions: [
+    { id: "q01", s: "6.1", q: "What did Nintendo make when Fusajiro Yamauchi founded it in 1889?", choices: ["Toy robots", "Hanafuda, Japanese playing cards", "Television sets", "Arcade machines"], a: 1, why: "Nintendo's turn toward toys came much later, through an engineer hired to maintain its card-making machines." },
+    { id: "q02", s: "6.1", q: "What was the Ultra Hand, which Nintendo sold for Christmas 1966?", choices: ["A game controller", "An extending arm that engineer Gunpei Yokoi built for fun; it sold more than a million units", "A robot that played cards", "A handheld game"], a: 1, why: "Yokoi had been hired to maintain card-making machines. The Ultra Hand was Nintendo's turn from cards toward toys." },
+    { id: "q03", s: "6.1", q: "By September 30, 2026, how did the Switch rank among Nintendo's systems?", choices: ["It had sold fewer than the Wii U", "It had sold 157.20 million consoles, more than any other system Nintendo has made", "It had been discontinued in 2019", "It sold only in Japan"], a: 1, why: "The Switch launched March 3, 2017, for $299.99. The DS sold 154.02 million and the Wii 101.63 million." },
+    { id: "q04", s: "6.1", q: "What did Nintendo do to the U.S. price of the Switch 2 on September 1, 2026?", choices: ["Cut it to $299.99", "Raised it from $449.99 to $499.99, citing component costs", "Made it free with a subscription", "Kept it the same"], a: 1, why: "The Switch 2 launched June 5, 2025, and sold more than 3.5 million units in four days, the fastest start of any Nintendo system." },
+    { id: "q05", s: "6.5", q: "In Girotra et al. (2023), GPT-4 and students each proposed 200 product ideas. What happened among the 42 ideas rated in the top tier?", choices: ["All came from students", "37 came from the AI", "Half came from each", "None were rated highly"], a: 1, why: "An AI idea cost an estimated 63 cents, against about $25 for a person working alone. The students' ideas were rated somewhat more novel." },
+    { id: "q06", s: "6.5", q: "Doshi and Hauser (2024) found a cost to AI-assisted story writing. What was it?", choices: ["The stories were rated less creative", "The AI-assisted stories were more similar to one another", "Writers refused to use AI", "The stories took longer to write"], a: 1, why: "Readers judged AI-assisted stories more creative and better written, but they converged. For companies, the risk is that every rival using the same tools lands on the same ideas." },
+    { id: "q07", s: "6.5", q: "Lee and Chung (2024) found people using ChatGPT produced ideas judged more creative. Where did most of the gain come from?", choices: ["Radically new ideas", "Incrementally new ideas", "Copying Google results", "Longer answers"], a: 1, why: "AI is good at filling the top of the development funnel; screening, testing, and judging what is truly different remain the hard part." },
+    { id: "q08", s: "6.5", q: "How did Nintendo's president Shuntaro Furukawa describe generative AI to shareholders in July 2024?", choices: ["As the company's main source of new games", "As raising intellectual property issues", "As useless for games", "As something Nintendo had already adopted fully"], a: 1, why: "That is a natural worry for a company whose value rests on characters it owns." },
+    { id: "q09", s: "6.5", q: "Which Nintendo teams merged between 2013 and 2015, and what did the combined group design?", choices: ["Marketing and sales; the Wii U", "Console and handheld hardware; the Switch, which is both", "Film and theme parks; Super Nintendo World", "Mobile and licensing; Pokemon Go"], a: 1, why: "The chapter offers it as an example of how the way development is organized shapes what gets made." },
+    { id: "q10", s: "6.7", q: "What is the main U.S. trademark law?", choices: ["The Magnuson-Moss Act of 1975", "The Lanham Act of 1946", "The Sherman Act of 1890", "The Copyright Act"], a: 1, why: "Trademarks protect names, logos, and other signs that identify who made a product." },
+    { id: "q11", s: "6.7", q: "How long are works made for hire, such as Nintendo's games and characters, protected by U.S. copyright?", choices: ["20 years from filing", "The author's life plus 70 years", "95 years from first publication or 120 years from creation, whichever ends first", "Forever, with renewal"], a: 2, why: "A work by an individual author is protected for the author's life plus 70 years." },
+    { id: "q12", s: "6.7", q: "What happened to Yuzu, a program that ran Switch games on computers?", choices: ["Nintendo bought it", "In 2024 its makers paid Nintendo $2.4 million to settle a copyright suit and shut it down", "It won a court case against Nintendo", "It became an official Nintendo product"], a: 1, why: "It is the chapter's example of Nintendo enforcing the copyright in its games." }
+  ]
+});

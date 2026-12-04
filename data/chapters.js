@@ -5,5 +5,6 @@ window.CHAPTERS = [
   { id: "ch02", number: 2, title: "How People and Organizations Buy", company: "Costco", file: "data/ch02.js" },
   { id: "ch03", number: 3, title: "Learning from Evidence", company: "Duolingo", file: "data/ch03.js" },
   { id: "ch04", number: 4, title: "The Market Around You", company: "McDonald's", file: "data/ch04.js" },
-  { id: "ch05", number: 5, title: "Choosing Where to Play", company: "Coca-Cola", file: "data/ch05.js" }
+  { id: "ch05", number: 5, title: "Choosing Where to Play", company: "Coca-Cola", file: "data/ch05.js" },
+  { id: "ch06", number: 6, title: "Building the Offer", company: "Nintendo", file: "data/ch06.js" }
 ];
