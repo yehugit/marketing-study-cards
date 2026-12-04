@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marketing Study Cards</title>
+<meta name="theme-color" content="#8f1d2c">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Study Cards">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, encouraging study tool; few hues, lots of air.
+   IDEA: a ruled paper index card, red header line and pale blue rules.
+   PICTURE: the card itself, large, at the top of each study view.
+   COLOUR and TYPE: deep cardinal band, white paper, blue rules; Source Serif 4 terms, Inter UI.
+   LAYOUT: band header with tabs, card centred under 720px, controls below; stacks on phones. */
+:root{color-scheme:light dark;
+--bg:light-dark(#f6f6f4,#141619);--ink:light-dark(#1b1d21,#e9e9e6);--mute:light-dark(#5d626b,#a3a7ad);
+--band:light-dark(#8f1d2c,#5a1320);--bandInk:#fff;--card:light-dark(#fff,#22252a);
+--rule:light-dark(#dde9f5,#2a3542);--red:light-dark(#c8102e,#ff5a6e);--line:light-dark(#e2e2de,#33363c);
+--good:light-dark(#1e7a46,#5fd08e);--bad:light-dark(#b3261e,#ff7b72);--chip:light-dark(#ecebe7,#2a2d33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+header{background:var(--band);color:var(--bandInk);padding:14px max(4vw,16px) 0}
+.top{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;max-width:760px;margin:0 auto}
+.brand{font-weight:700;font-size:17px;line-height:1.2}
+.brand small{display:block;font-weight:400;opacity:.85;font-size:13px}
+select{font:inherit;font-size:16px;padding:8px 10px;border-radius:8px;border:1px solid rgba(255,255,255,.35);background:rgba(0,0,0,.18);color:#fff;max-width:100%}
+select option{color:#111}
+nav{display:flex;gap:4px;max-width:760px;margin:12px auto 0}
+nav a{color:#fff;text-decoration:none;padding:10px 14px 12px;border-radius:10px 10px 0 0;font-weight:600;opacity:.8;min-height:44px}
+nav a[aria-current=page]{background:var(--bg);color:var(--ink);opacity:1}
+main{max-width:760px;margin:0 auto;padding:20px max(4vw,16px) 48px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px;color:var(--mute);font-size:14px}
+.chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;margin-bottom:14px;scrollbar-width:thin}
+.chip{flex:none;border:1px solid var(--line);background:var(--chip);border-radius:999px;padding:8px 13px;font-size:14px;min-height:40px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.stat b{color:var(--ink);font-weight:600}
+.card{position:relative;background:var(--card);border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.08),0 10px 30px -12px rgba(0,0,0,.25);
+ min-height:clamp(280px,46vh,400px);padding:56px clamp(20px,5vw,44px) 28px;
+ background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 31px,var(--rule) 31px,var(--rule) 32px);background-position:0 54px;background-size:100% 100%;background-repeat:no-repeat;
+ display:flex;flex-direction:column;cursor:pointer;user-select:none}
+.card::before{content:"";position:absolute;left:0;right:0;top:46px;height:2px;background:var(--red);opacity:.75}
+.card .meta{position:absolute;top:14px;left:clamp(20px,5vw,44px);right:16px;display:flex;justify-content:space-between;font-size:13px;color:var(--mute)}
+.front{font:600 clamp(26px,5vw,40px)/1.15 "Source Serif 4",Georgia,serif;text-wrap:balance;margin:auto 0;text-align:center}
+.front.def{font:500 clamp(18px,3vw,21px)/1.6 Inter,sans-serif;text-align:left}
+.back{border-top:1px dashed var(--line);margin-top:20px;padding-top:16px;font-size:17px;line-height:32px}
+.back .t{font:600 22px/1.3 "Source Serif 4",Georgia,serif;margin-bottom:6px}
+.back .ex{color:var(--mute);font-size:15px;line-height:1.6;margin-top:8px}
+.hint{margin-top:auto;padding-top:16px;text-align:center;color:var(--mute);font-size:14px}
+.reveal{animation:up .22s ease-out}@keyframes up{from{opacity:0;transform:translateY(6px)}}
+@media (prefers-reduced-motion:reduce){.reveal{animation:none}}
+.rate{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:16px}
+.rate button,.btn{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:10px 6px;min-height:56px;font-weight:600}
+.rate button span{display:block;font-weight:400;font-size:13px;color:var(--mute)}
+.rate .again{border-color:var(--bad);color:var(--bad)}
+.btn{padding:12px 18px;min-height:48px}
+.btn.primary{background:var(--band);border-color:var(--band);color:#fff;width:100%;margin-top:16px}
+.q{font:600 clamp(19px,3vw,23px)/1.4 "Source Serif 4",Georgia,serif;margin:auto 0 18px}
+.choices{display:grid;gap:8px}
+.choice{text-align:left;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:12px 14px;min-height:52px;line-height:1.4;display:flex;gap:10px}
+.choice i{font-style:normal;color:var(--mute);font-weight:600;flex:none;width:1.2em}
+.choice.right{border-color:var(--good);box-shadow:inset 0 0 0 1px var(--good)}
+.choice.wrong{border-color:var(--bad);box-shadow:inset 0 0 0 1px var(--bad)}
+.feedback{margin-top:14px;padding:12px 14px;border-radius:10px;background:var(--chip);line-height:1.55}
+.feedback b.ok{color:var(--good)}.feedback b.no{color:var(--bad)}
+.done{text-align:center;padding:36px 12px}
+.done h2{font:600 28px/1.15 "Source Serif 4",Georgia,serif;margin:0 0 8px}
+.done p{color:var(--mute);margin:0 0 18px}
+.done .row{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+h2.sec{font:600 24px/1.2 "Source Serif 4",Georgia,serif;margin:8px 0 12px}
+.prog{display:grid;gap:10px;margin-bottom:28px}
+.prow{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 4.5em;gap:10px;align-items:center;font-size:14px}
+.meter{display:flex;height:12px;border-radius:6px;overflow:hidden;background:var(--chip)}
+.meter i{display:block;height:100%}
+.m1{background:var(--good)}.m2{background:light-dark(#e3a33b,#d9a441)}
+.prow .n{text-align:right;color:var(--mute);font-variant-numeric:tabular-nums}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--mute);margin:-4px 0 12px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.box{border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:14px;background:var(--card)}
+.box h3{margin:0 0 6px;font-size:16px}.box p{margin:0 0 10px;color:var(--mute);font-size:15px}
+textarea{width:100%;min-height:90px;font:14px/1.4 ui-monospace,Menlo,monospace;padding:10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.warn{background:light-dark(#fff4d6,#3a3016);border-radius:10px;padding:10px 14px;font-size:14px;margin-bottom:14px}
+.small{font-size:13px;color:var(--mute)}
+@media(max-width:600px){.prow{grid-template-columns:minmax(0,1fr) 4em}.prow .meter{grid-column:1/-1;order:3}.rate button{font-size:15px}}
+</style>
+<script src="data/chapters.js"></script>
+</head>
+<body>
+<header>
+  <div class="top">
+    <div class="brand">Marketing Study Cards<small>Introduction to Marketing: Evidence-Driven Decisions in the Age of AI</small></div>
+    <select id="chap" aria-label="Chapter"></select>
+  </div>
+  <nav>
+    <a href="#cards" data-v="cards">Flashcards</a>
+    <a href="#practice" data-v="practice">Practice</a>
+    <a href="#progress" data-v="progress">Progress</a>
+  </nav>
+</header>
+<main id="app"><p class="small">Loading…</p></main>
+<script>
+{
+const DAY = 864e5, NEW_CARDS = 20, NEW_QS = 15, KEY = "mk-study-v2";
+const $ = s => document.querySelector(s), app = $("#app");
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const today = () => { const d = new Date(); d.setHours(0,0,0,0); return d.getTime(); };
+const dayKey = () => { const d = new Date(); return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate(); };
+
+/* ---------- storage: on this device only ---------- */
+let canSave = true, S;
+function load(){ try{ S = JSON.parse(localStorage.getItem(KEY)) || null; }catch(e){ canSave = false; }
+  S = S && S.v === 1 ? S : { v:1, items:{}, day:"", newC:0, newQ:0, extra:0, dir:"term" }; }
+function save(){ if(!canSave) return; try{ localStorage.setItem(KEY, JSON.stringify(S)); }catch(e){ canSave = false; } }
+function rollDay(){ if(S.day !== dayKey()){ S.day = dayKey(); S.newC = 0; S.newQ = 0; S.extra = 0; save(); } }
+load(); rollDay();
+
+/* ---------- spaced repetition (simplified SM-2) ---------- */
+// grade: 1 again, 2 hard, 3 good, 4 easy
+function schedule(st, g){
+  st = Object.assign({ r:0, iv:0, ef:2.5, l:0 }, st || {});
+  if(g === 1){ st.r = 0; st.iv = 0; st.ef = Math.max(1.3, st.ef - .2); st.l++; st.due = Date.now() + 6e4; return st; }
+  if(st.r === 0) st.iv = g === 4 ? 4 : 1;
+  else if(st.r === 1) st.iv = g === 2 ? 2 : g === 3 ? 3 : 6;
+  else st.iv = Math.max(st.iv + 1, Math.round(st.iv * (g === 2 ? 1.2 : g === 3 ? st.ef : st.ef * 1.3)));
+  st.ef = Math.min(3, Math.max(1.3, st.ef + (g === 2 ? -.15 : g === 4 ? .15 : 0)));
+  st.r++; st.due = today() + st.iv * DAY; return st;
+}
+const ivLabel = (st, g) => { const n = schedule(st, g); return g === 1 ? "soon" : n.iv === 1 ? "1 day" : n.iv + " days"; };
+const stateOf = id => S.items[CH.id + ":" + id];
+const setState = (id, st) => { S.items[CH.id + ":" + id] = st; save(); };
+const status = st => !st ? "new" : st.iv >= 7 ? "known" : "learning";
+
+/* ---------- chapters ---------- */
+let CH = null, view = "cards", filter = "all", queue = [], cur = null, shown = false, picked = null, order = [], tally = { right:0, total:0 }, cram = false;
+window.registerChapter = c => { CH = c; build(); render(); };
+function loadChapter(id){
+  const meta = CHAPTERS.find(c => c.id === id) || CHAPTERS[0];
+  S.chap = meta.id; save(); CH = null;
+  const s = document.createElement("script"); s.src = meta.file;
+  s.onerror = () => { app.innerHTML = '<p class="warn">This chapter could not be loaded.</p>'; };
+  document.body.appendChild(s);
+}
+$("#chap").innerHTML = CHAPTERS.map(c => `<option value="${esc(c.id)}">Chapter ${c.number}: ${esc(c.company)}</option>`).join("");
+$("#chap").value = S.chap || CHAPTERS[0].id;
+$("#chap").onchange = e => loadChapter(e.target.value);
+
+/* ---------- queues ---------- */
+function pool(kind){ const list = kind === "cards" ? CH.cards : CH.questions; return filter === "all" ? list : list.filter(x => x.s === filter); }
+function build(){
+  const kind = view === "practice" ? "questions" : "cards";
+  if(view === "progress") return;
+  const items = pool(kind), now = Date.now();
+  if(cram){ queue = shuffle(items.slice()); }
+  else{
+    const due = items.filter(x => { const st = stateOf(x.id); return st && st.due <= now; }).sort((a,b) => stateOf(a.id).due - stateOf(b.id).due);
+    const left = kind === "cards" ? NEW_CARDS + S.extra - S.newC : NEW_QS + S.extra - S.newQ;
+    const fresh = items.filter(x => !stateOf(x.id)).slice(0, Math.max(0, left));
+    queue = due.concat(kind === "questions" ? shuffle(fresh) : fresh);
+  }
+  next();
+}
+function next(){ cur = queue.shift() || null; shown = false; picked = null; if(cur && cur.choices) order = shuffle(cur.choices.map((_, i) => i)); }
+function shuffle(a){ for(let i = a.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+function grade(g){
+  const st = stateOf(cur.id), isNew = !st;
+  if(isNew){ if(view === "practice") S.newQ++; else S.newC++; }
+  setState(cur.id, schedule(st, g));
+  if(g === 1) queue.splice(Math.min(3, queue.length), 0, cur);
+  next(); render();
+}
+function nextDue(kind){
+  const ds = pool(kind).map(x => stateOf(x.id)).filter(Boolean).map(s => s.due).filter(d => d > Date.now());
+  if(!ds.length) return "";
+  const d = Math.min(...ds), days = Math.round((d - today()) / DAY);
+  return days <= 0 ? "Next review: later today." : days === 1 ? "Next review: tomorrow." : `Next review: in ${days} days.`;
+}
+
+/* ---------- views ---------- */
+function chips(){
+  const secs = Object.entries(CH.sections);
+  return `<div class="chips" role="group" aria-label="Section">` +
+    [["all","All sections"]].concat(secs.map(([k,v]) => [k, k + " " + v])).map(([k,v]) =>
+      `<button class="chip" data-sec="${esc(k)}" aria-pressed="${filter === k}">${esc(v)}</button>`).join("") + `</div>`;
+}
+function counts(kind){
+  const items = pool(kind), now = Date.now();
+  const due = items.filter(x => { const s = stateOf(x.id); return s && s.due <= now; }).length;
+  const left = Math.max(0, (kind === "cards" ? NEW_CARDS - S.newC : NEW_QS - S.newQ) + S.extra);
+  const unseen = items.filter(x => !stateOf(x.id)).length;
+  return `<span class="stat"><b>${due}</b> due</span> · <span class="stat"><b>${Math.min(left, unseen)}</b> new today</span>` + (cram ? ` · <span class="stat"><b>Review all</b> mode</span>` : "");
+}
+function doneView(kind){
+  return `<div class="card" style="cursor:default"><div class="done" style="margin:auto">
+    <h2>You're caught up</h2><p>${esc(nextDue(kind) || "Nothing scheduled yet.")} Cards you missed will come back sooner.</p>
+    <div class="row"><button class="btn" data-act="more">Add 10 new</button><button class="btn" data-act="cram">Review all in this section</button></div></div></div>`;
+}
+function cardsView(){
+  const warn = canSave ? "" : `<div class="warn">This browser is blocking storage, so progress will reset when you close the page.</div>`;
+  const head = warn + chips() + `<div class="bar">${counts("cards")}<span style="flex:1"></span>
+    <button class="chip" data-act="dir" aria-label="Switch which side shows first">${S.dir === "term" ? "Term first" : "Definition first"}</button></div>`;
+  if(!cur) return head + doneView("cards");
+  const st = stateOf(cur.id), defFirst = S.dir === "def";
+  const front = defFirst ? `<div class="front def">${esc(cur.def)}</div>` : `<div class="front">${esc(cur.term)}</div>`;
+  const back = !shown ? `<div class="hint">Tap the card or press Space to show the answer</div>` :
+    `<div class="back reveal">${defFirst ? `<div class="t">${esc(cur.term)}</div>` : esc(cur.def)}${cur.ex ? `<div class="ex">${esc(cur.ex)}</div>` : ""}</div>`;
+  const ctrl = !shown ? `<button class="btn primary" data-act="show">Show answer</button>` :
+    `<div class="rate">${["Again","Hard","Good","Easy"].map((l, i) =>
+      `<button class="${i ? "" : "again"}" data-g="${i + 1}">${l}<span>${ivLabel(st, i + 1)}</span></button>`).join("")}</div>`;
+  return head + `<div class="card" data-act="show" role="button" tabindex="0" aria-label="Flashcard">
+    <div class="meta"><span>Section ${esc(cur.s)}</span><span>${status(st) === "new" ? "New" : status(st) === "known" ? "Known" : "Learning"}</span></div>
+    ${front}${back}</div>${ctrl}`;
+}
+function practiceView(){
+  const score = tally.total ? ` · <span class="stat"><b>${tally.right}/${tally.total}</b> this session</span>` : "";
+  const head = chips() + `<div class="bar">${counts("questions")}${score}</div>`;
+  if(!cur) return head + doneView("questions");
+  const L = "ABCD";
+  const ch = order.map((i, k) => {
+    const cls = picked === null ? "" : i === cur.a ? " right" : i === picked ? " wrong" : "";
+    return `<button class="choice${cls}" data-pick="${i}" ${picked !== null ? "disabled" : ""}><i>${L[k]}</i><span>${esc(cur.choices[i])}</span></button>`;
+  }).join("");
+  const fb = picked === null ? "" : `<div class="feedback reveal">${picked === cur.a ? '<b class="ok">Correct.</b> ' : '<b class="no">Not quite.</b> This one will come back soon. '}${esc(cur.why)}</div>
+    <button class="btn primary" data-act="next">Next question</button>`;
+  return head + `<div class="card" style="cursor:default;min-height:0">
+    <div class="meta"><span>Section ${esc(cur.s)}</span><span>Practice</span></div>
+    <div class="q">${esc(cur.q)}</div><div class="choices">${ch}</div>${fb}</div>`;
+}
+function progressView(){
+  const rows = kind => Object.entries(CH.sections).map(([k, v]) => {
+    const items = (kind === "cards" ? CH.cards : CH.questions).filter(x => x.s === k);
+    const kn = items.filter(x => status(stateOf(x.id)) === "known").length, le = items.filter(x => status(stateOf(x.id)) === "learning").length;
+    const p = n => items.length ? (n / items.length * 100).toFixed(1) : 0;
+    return `<div class="prow"><span>${esc(k)} ${esc(v)}</span><div class="meter" role="img" aria-label="${kn} known, ${le} learning of ${items.length}"><i class="m1" style="width:${p(kn)}%"></i><i class="m2" style="width:${p(le)}%"></i></div><span class="n">${kn}/${items.length}</span></div>`;
+  }).join("");
+  const standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
+  return `<h2 class="sec">Chapter progress</h2>
+    <div class="legend"><span><i class="m1"></i>Known (next review a week or more away)</span><span><i class="m2"></i>Learning</span></div>
+    <h3 style="margin:0 0 8px;font-size:16px">Flashcards</h3><div class="prog">${rows("cards")}</div>
+    <h3 style="margin:0 0 8px;font-size:16px">Practice questions</h3><div class="prog">${rows("questions")}</div>
+    <div class="box"><h3>Your progress stays on this device</h3><p>No account and no sign-in. Nothing you study is sent anywhere. To move to another phone or laptop, copy your backup code here and paste it there.</p>
+      <div class="row"><button class="btn" data-act="export">Copy backup code</button><button class="btn" data-act="import">Restore from code</button></div>
+      <div id="io"></div></div>
+    ${standalone ? "" : `<div class="box"><h3>Use it offline</h3><p>On iPhone, open this page in Safari, tap Share, then Add to Home Screen. On Android or a laptop in Chrome or Edge, use Install app in the browser menu. It then opens like an app and works without a connection.</p></div>`}
+    <div class="box"><h3>Start over</h3><p>Erase all progress for this chapter on this device.</p><div class="row" id="reset"><button class="btn" data-act="reset">Reset chapter progress</button></div></div>
+    <p class="small">Study items are written for practice from the chapter text. They are not exam questions.</p>`;
+}
+function render(){
+  document.querySelectorAll("nav a").forEach(a => a.setAttribute("aria-current", a.dataset.v === view ? "page" : "false"));
+  if(!CH){ app.innerHTML = '<p class="small">Loading…</p>'; return; }
+  app.innerHTML = view === "practice" ? practiceView() : view === "progress" ? progressView() : cardsView();
+}
+
+/* ---------- events ---------- */
+app.addEventListener("click", e => {
+  const t = e.target.closest("[data-act],[data-g],[data-pick],[data-sec]"); if(!t) return;
+  if(t.dataset.sec){ filter = t.dataset.sec; cram = false; build(); render(); return; }
+  if(t.dataset.g){ grade(+t.dataset.g); return; }
+  if(t.dataset.pick !== undefined){ if(picked !== null) return; picked = +t.dataset.pick; tally.total++; if(picked === cur.a) tally.right++;
+    const st = stateOf(cur.id); if(!st) S.newQ++; setState(cur.id, schedule(st, picked === cur.a ? 3 : 1)); render(); return; }
+  const a = t.dataset.act;
+  if(a === "show" && view === "cards" && cur && !shown){ shown = true; render(); }
+  else if(a === "next"){ if(picked !== cur.a) queue.splice(Math.min(3, queue.length), 0, cur); next(); render(); }
+  else if(a === "dir"){ S.dir = S.dir === "term" ? "def" : "term"; save(); render(); }
+  else if(a === "more"){ S.extra += 10; save(); cram = false; build(); render(); }
+  else if(a === "cram"){ cram = true; build(); render(); }
+  else if(a === "export"){ const code = btoa(unescape(encodeURIComponent(JSON.stringify(S))));
+    $("#io").innerHTML = `<p style="margin-top:12px">Your backup code:</p><textarea readonly>${esc(code)}</textarea>`;
+    $("#io textarea").select(); navigator.clipboard && navigator.clipboard.writeText(code).then(() => $("#io p").textContent = "Copied. Your backup code:").catch(() => {}); }
+  else if(a === "import"){ $("#io").innerHTML = `<p style="margin-top:12px">Paste a backup code:</p><textarea id="code"></textarea><div class="row" style="margin-top:8px"><button class="btn" data-act="doimport">Restore</button></div>`; }
+  else if(a === "doimport"){ try{ const d = JSON.parse(decodeURIComponent(escape(atob($("#code").value.trim())))); if(d.v !== 1) throw 0; S = d; rollDay(); save(); $("#io").innerHTML = "<p style='margin-top:12px'>Restored.</p>"; setTimeout(render, 700); }catch(err){ $("#io p").textContent = "That code didn't work. Check that you copied all of it."; } }
+  else if(a === "reset"){ $("#reset").innerHTML = `<button class="btn" data-act="reset2" style="border-color:var(--bad);color:var(--bad)">Yes, erase it</button><button class="btn" data-act="cancel">Cancel</button>`; }
+  else if(a === "reset2"){ Object.keys(S.items).filter(k => k.startsWith(CH.id + ":")).forEach(k => delete S.items[k]); save(); render(); }
+  else if(a === "cancel"){ render(); }
+});
+document.addEventListener("keydown", e => {
+  if(e.target.tagName === "TEXTAREA" || e.metaKey || e.ctrlKey || !CH || !cur) return;
+  if(view === "cards"){
+    if(!shown && (e.key === " " || e.key === "Enter")){ e.preventDefault(); shown = true; render(); }
+    else if(shown && "1234".includes(e.key)) grade(+e.key);
+  } else if(view === "practice"){
+    const k = "1234abcd".indexOf(e.key.toLowerCase());
+    if(picked === null && k >= 0 && order[k % 4] !== undefined) app.querySelectorAll(".choice")[k % 4].click();
+    else if(picked !== null && (e.key === "Enter" || e.key === " ")){ e.preventDefault(); app.querySelector('[data-act="next"]').click(); }
+  }
+});
+function route(){ const h = location.hash.slice(1); view = ["cards","practice","progress"].includes(h) ? h : "cards"; cram = false; tally = { right:0, total:0 }; if(CH) build(); render(); }
+window.addEventListener("hashchange", route);
+route(); loadChapter($("#chap").value);
+
+/* ---------- offline support when hosted as its own site ---------- */
+if("serviceWorker" in navigator && location.protocol === "https:" && window.top === window.self){
+  try{ navigator.serviceWorker.register("sw.js").catch(() => {}); }catch(e){}
+}
+}
+</script>
+</body>
+</html>

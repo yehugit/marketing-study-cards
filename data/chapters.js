@@ -1,0 +1,6 @@
+/* Chapter list. To add a chapter: write data/chNN.js (same shape as ch01.js),
+   then add one line here. "file" is loaded on demand. */
+window.CHAPTERS = [
+  { id: "ch01", number: 1, title: "What Is Marketing", company: "Netflix", file: "data/ch01.js" }
+  // { id: "ch02", number: 2, title: "Company and Marketing Strategy", company: "...", file: "data/ch02.js" },
+];
