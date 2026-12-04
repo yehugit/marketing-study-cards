@@ -1,0 +1,63 @@
+/* Chapter 8 study set: Telling the Story (Dollar Shave Club).
+   Written for self-study from the chapter text. These are practice items, not exam or quiz items. */
+registerChapter({
+  id: "ch08",
+  sections: {
+    "8.1": "The company: Dollar Shave Club",
+    "8.2": "How communication works",
+    "8.3": "Integrated communications",
+    "8.4": "Planning the message",
+    "8.5": "Media and budget",
+    "8.6": "Measuring advertising",
+    "8.7": "Public relations",
+    "8.8": "Honest messages"
+  },
+  cards: [
+    { id: "c01", s: "8.2", term: "Marketing communications", def: "All the messages a company uses to tell its market about itself and its offers, through every channel it controls or influences." },
+    { id: "c02", s: "8.2", term: "Advertising", def: "Paid, nonpersonal communication about a product, brand, or organization by an identified sponsor." },
+    { id: "c03", s: "8.2", term: "Paid, owned, earned, shared media", def: "Paid: space or time the company buys. Owned: channels it runs itself. Earned: coverage it does not pay for. Shared: what customers pass along. Paid is controlled but believed least." },
+    { id: "c04", s: "8.2", term: "Sender, encoding, channel, decoding, receiver", def: "The path of a message: a sender encodes an idea, it travels through a channel, and a receiver decodes it." },
+    { id: "c05", s: "8.2", term: "Noise; feedback", def: "Noise is anything that distorts or drowns out a message. Feedback is the receiver's response returning to the sender." },
+    { id: "c06", s: "8.2", term: "AIDA; hierarchy of effects; purchase funnel", def: "Step models of persuasion: attention, interest, desire, action; or awareness through purchase. Useful checklists, poor descriptions of how most people buy." },
+    { id: "c07", s: "8.2", term: "Mental availability", def: "How easy a brand is to think of when a buyer is ready to choose. Advertising's main contribution to growth for frequently bought products." },
+    { id: "c08", s: "8.3", term: "Touchpoint", def: "Any place a customer meets the brand: an ad, a box, a website, a store, a support call." },
+    { id: "c09", s: "8.3", term: "Integrated marketing communications", def: "Planning all of a company's messages and channels together so they deliver one clear, consistent story." },
+    { id: "c10", s: "8.3", term: "Push vs. pull strategy", def: "Push directs effort at the channel (sales force, trade discounts) so retailers promote the product. Pull directs effort at end buyers, who then ask for it." },
+    { id: "c11", s: "8.4", term: "Informative, persuasive, reminder advertising", def: "Informative: tells people something exists and what it does. Persuasive: gives reasons to choose this brand. Reminder: keeps a familiar brand easy to think of." },
+    { id: "c12", s: "8.4", term: "Comparative advertising", def: "Advertising that compares a brand with named or clearly identified rivals." },
+    { id: "c13", s: "8.4", term: "Message strategy vs. creative execution", def: "Message strategy is what the company wants to say (benefit, reason to believe, position). Creative execution is how it says it." },
+    { id: "c14", s: "8.4", term: "Rational vs. emotional appeal", def: "A rational appeal works through facts and self-interest; an emotional appeal works through feelings such as humor, warmth, or fear." },
+    { id: "c15", s: "8.4", term: "Source", def: "The person or character who delivers a message. It persuades more when seen as expert, trustworthy, and likable." },
+    { id: "c16", s: "8.4", term: "Distinctive brand assets", def: "A color, logo, character, sound, or tone of voice people link to the brand without being told." },
+    { id: "c17", s: "8.4", term: "Advertainment; product placement; native advertising", def: "Advertainment: an ad people seek out and share. Product placement: a brand inside a show or film. Native advertising: paid content made to look like the editorial content around it." },
+    { id: "c18", s: "8.5", term: "Reach; frequency", def: "Reach is the share of the target exposed at least once in a period. Frequency is the average number of exposures per person reached." },
+    { id: "c19", s: "8.5", term: "Gross rating points; impressions", def: "GRPs = reach x average frequency (40 percent reach x 3 = 120 GRPs). Impressions are the total number of exposures." },
+    { id: "c20", s: "8.5", term: "Cost per thousand", def: "The cost of delivering 1,000 impressions, which lets a planner compare media of different sizes." },
+    { id: "c21", s: "8.5", term: "Continuous, flighting, pulsing", def: "Timing patterns: a steady level, bursts with gaps, or a steady base with bursts on top." },
+    { id: "c22", s: "8.5", term: "Programmatic buying; connected television", def: "Programmatic: software bids for one impression at a time in a split-second auction. Connected TV: streaming viewed on a television set." },
+    { id: "c23", s: "8.5", term: "Search advertising; pay-per-click", def: "Paid listings beside search results, bought by keyword auction; the advertiser usually pays only when someone clicks." },
+    { id: "c24", s: "8.5", term: "Click-through, conversion, CPC, CPA", def: "Click-through rate: share who click. Conversion rate: share of clicks that buy or sign up. Cost per click and cost per acquisition divide spending by clicks and new customers." },
+    { id: "c25", s: "8.5", term: "Budget methods", def: "Affordable (what's left), percentage of sales, competitive parity (match rivals), objective-and-task (cost of the tasks needed to reach objectives)." },
+    { id: "c26", s: "8.6", term: "Communication vs. sales effects", def: "Communication effects: was the message seen, understood, remembered, liked. Sales effects: did it change what people bought." },
+    { id: "c27", s: "8.6", term: "Holdout test; lift", def: "A holdout test compares people or areas that saw a campaign with similar ones, chosen at random, that did not. Lift is the extra sales the campaign caused." },
+    { id: "c28", s: "8.6", term: "Synthetic performer", def: "An AI-made human likeness that is not a real, identifiable person." },
+    { id: "c29", s: "8.7", term: "Public relations", def: "Managing what an organization communicates to the public and how the public sees it, mostly through attention it earns rather than buys." },
+    { id: "c30", s: "8.7", term: "Advertising value equivalency", def: "The cost of buying the same space as an ad, once used to value press coverage. Rejected by the Barcelona Principles." },
+    { id: "c31", s: "8.8", term: "Deception; substantiation", def: "A claim is deceptive if it is likely to mislead a reasonable consumer and matters to the decision. Substantiation: an advertiser needs a reasonable basis for an objective claim before making it." },
+    { id: "c32", s: "8.8", term: "Puffery", def: "Vague praise that no reasonable buyer would take as a measurable fact, such as \"the best coffee in town.\" Allowed." },
+    { id: "c33", s: "8.8", term: "Endorsement", def: "Praise from a person; any payment or connection with the brand must be clearly disclosed." }
+  ],
+  questions: [
+    { id: "q01", s: "8.1", q: "What share of the U.S. men's razor market did Gillette hold in 2010, when Dollar Shave Club's founders saw their opening?", choices: ["About 20 percent", "About 70 percent", "About 95 percent", "About 40 percent"], a: 1, why: "Men's razors were a classic case of a cheap handle and expensive refills, and many stores kept cartridges in locked cases. By 2016 Gillette's share had fallen to about 54 percent." },
+    { id: "q02", s: "8.1", q: "What was The Bathroom Minutes?", choices: ["A podcast", "A short printed magazine of jokes and tips in each Dollar Shave Club box", "A TV show", "A loyalty program"], a: 1, why: "By the time the company began buying TV time in 2013, the brand had a recognizable voice in every place a customer met it." },
+    { id: "q03", s: "8.1", q: "How did Gillette respond to Dollar Shave Club in 2015 and 2017?", choices: ["It ignored the company", "It launched its own shave club in June 2015 and cut prices by an average of about 12 percent in April 2017", "It bought Dollar Shave Club", "It stopped selling cartridges in stores"], a: 1, why: "A challenger had moved the market leader's prices with a story rather than a better blade." },
+    { id: "q04", s: "8.1", q: "Who bought Dollar Shave Club in 2016, and roughly for how much?", choices: ["Procter & Gamble, $100 million", "Unilever, a reported $1 billion in cash", "Amazon, $3 billion", "Walmart, $500 million"], a: 1, why: "The company had 3.2 million members. Unilever later sold 65 percent of it to Nexus Capital Management in 2023." },
+    { id: "q05", s: "8.1", q: "Why did Dollar Shave Club's 2026 Super Bowl campaign run on connected TV and social media instead of the broadcast?", choices: ["It could not afford a Super Bowl spot", "NBCUniversal said the profane ad could not run on broadcast television", "It wanted to save money", "Its agency refused to make a TV ad"], a: 1, why: "The campaign, built around a \"B.S. Meter\" that beeps at rival razors, ran from January 26, 2026. The rejection became a news story of its own." },
+    { id: "q06", s: "8.2", q: "Who described the steps of attention, interest, desire, and action, later shortened to AIDA?", choices: ["E. St. Elmo Lewis, an advertising writer, around 1900", "Lavidge and Steiner in 1961", "Shannon in 1948", "Sharp in 2010"], a: 0, why: "Lewis described them as the steps a salesperson should lead a buyer through. They are the ancestor of the purchase funnel marketers still draw." },
+    { id: "q07", s: "8.5", q: "Outside China, what share of worldwide advertising revenue did Alphabet, Meta, and Amazon take, by WPP Media's 2026 forecast?", choices: ["About 10 percent", "57.6 percent", "About 90 percent", "About 25 percent"], a: 1, why: "WPP Media forecast worldwide ad revenue of about $1.3 trillion in 2026, and no traditional media company ranked in the top ten." },
+    { id: "q08", s: "8.5", q: "About how much did NBCUniversal charge on average for a 30-second spot in the February 2026 Super Bowl?", choices: ["$800,000", "About $8 million", "About $80 million", "$80,000"], a: 1, why: "A few spots sold for more than $10 million. Live sports still gather audiences no feed can match." },
+    { id: "q09", s: "8.5", q: "In 2025, by the Interactive Advertising Bureau's count, how did U.S. social media ad revenue compare with search?", choices: ["Social ($117.7 billion, up 32.6 percent) edged past search ($114.2 billion, up 11 percent)", "Search was ten times larger", "Social was half of search", "They were exactly equal"], a: 0, why: "U.S. internet advertising revenue reached $294.6 billion in 2025." },
+    { id: "q10", s: "8.6", q: "What happened to McDonald's Netherlands' AI-made Christmas ad in December 2025?", choices: ["It won an award", "It was pulled three days after release, after viewers called it creepy", "It became the most-watched ad of the year", "It was made into a film"], a: 1, why: "Audiences do not always welcome machine-made ads. Dollar Shave Club's approach has been to make the artificiality part of the joke and keep real people on camera when it wants to be believed." },
+    { id: "q11", s: "8.8", q: "What did the FTC do on December 22, 2025, under its rule on reviews and testimonials?", choices: ["Repealed the rule", "Sent its first warning letters under the rule to ten companies", "Banned all online reviews", "Fined Dollar Shave Club"], a: 1, why: "The rule took effect October 21, 2024. The Endorsement Guides were last revised in June 2023." }
+  ]
+});
