@@ -10,5 +10,6 @@ window.CHAPTERS = [
   { id: "ch07", number: 7, title: "Capturing Value", company: "Apple", file: "data/ch07.js" },
   { id: "ch08", number: 8, title: "Telling the Story", company: "Dollar Shave Club", file: "data/ch08.js" },
   { id: "ch09", number: 9, title: "Reaching People Directly", company: "e.l.f. Beauty", file: "data/ch09.js" },
-  { id: "ch10", number: 10, title: "Getting There", company: "Amazon", file: "data/ch10.js" }
+  { id: "ch10", number: 10, title: "Getting There", company: "Amazon", file: "data/ch10.js" },
+  { id: "ch11", number: 11, title: "Making the Sale", company: "Salesforce", file: "data/ch11.js" }
 ];

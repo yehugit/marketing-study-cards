@@ -1,0 +1,60 @@
+/* Chapter 11 study set: Making the Sale (Salesforce).
+   Written for self-study from the chapter text. These are practice items, not exam or quiz items. */
+registerChapter({
+  id: "ch11",
+  sections: {
+    "11.1": "The company: Salesforce",
+    "11.2": "What personal selling does",
+    "11.3": "The selling process",
+    "11.4": "Building and paying a sales force",
+    "11.5": "Machines that sell",
+    "11.6": "Sales promotion",
+    "11.7": "Selling within the law"
+  },
+  cards: [
+    { id: "c01", s: "11.2", term: "Personal selling", def: "Person-to-person communication in which a seller learns what a buyer needs and offers something of value in exchange. The only communication tool that can listen and change course mid-conversation, and the most expensive per contact." },
+    { id: "c02", s: "11.2", term: "Sales development representative; account executive", def: "SDRs find and qualify prospects and pass promising ones on. Account executives run the meetings and close the deals." },
+    { id: "c03", s: "11.2", term: "Account manager; sales engineer", def: "Account managers (customer success managers) look after existing customers. Sales engineers bring technical expertise to a deal." },
+    { id: "c04", s: "11.2", term: "Inside vs. field sales", def: "Inside sales work by phone, email, and video from an office; field sales visit customers." },
+    { id: "c05", s: "11.2", term: "Order taker vs. order getter", def: "Order takers handle routine repeat purchases; order getters find new customers and win new business." },
+    { id: "c06", s: "11.2", term: "Transactional, consultative, relationship selling", def: "Transactional: present a product and push for one sale. Consultative (solution): start with the customer's problem. Relationship: treat each deal as one step in a long account." },
+    { id: "c07", s: "11.3", term: "Selling process", def: "Prospecting, qualifying, preapproach, presentation, handling objections, closing, and follow-up." },
+    { id: "c08", s: "11.3", term: "Prospecting; qualifying; preapproach", def: "Prospecting finds possible buyers (leads). Qualifying decides which leads are worth pursuing. The preapproach is research before the first contact." },
+    { id: "c09", s: "11.3", term: "Handling objections; closing; follow-up", def: "Treat objections as information and answer with evidence. Closing asks for a commitment. Follow-up makes sure what was promised is delivered." },
+    { id: "c10", s: "11.3", term: "Adaptive selling", def: "Changing approach during and across conversations based on what the seller learns about the buyer (Weitz, Sujan, and Sujan 1986)." },
+    { id: "c11", s: "11.3", term: "Sales pipeline", def: "Opportunities by stage: leads, qualified opportunities, proposals, and deals closed, won or lost." },
+    { id: "c12", s: "11.3", term: "Win rate; sales cycle", def: "Win rate: share of qualified opportunities that become sales. Sales cycle: time from first contact to a closed deal." },
+    { id: "c13", s: "11.4", term: "Territory, product, customer structures", def: "Ways to organize sellers: by area (each seller covers everything there), by product line, or by type of customer." },
+    { id: "c14", s: "11.4", term: "Key account management; team selling", def: "Key account management gives the largest customers a dedicated team. Team selling brings specialists into a complex deal." },
+    { id: "c15", s: "11.4", term: "Workload approach", def: "Sizing a sales force by the calls each account needs divided by the calls one seller can make." },
+    { id: "c16", s: "11.4", term: "Salary; commission; bonus", def: "Salary gives stable income; commission is a share of each sale; a bonus rewards reaching a goal." },
+    { id: "c17", s: "11.4", term: "Quota; accelerator", def: "A quota is the sales target for a period. An accelerator pays higher commission rates above quota." },
+    { id: "c18", s: "11.4", term: "Activity vs. outcome measures", def: "Activity measures count what sellers do (calls, meetings); outcome measures count results (sales, wins, margin)." },
+    { id: "c19", s: "11.5", term: "AI sales agent; AI coach", def: "An AI sales agent talks with prospects for the seller; an AI coach gives sellers feedback on their calls." },
+    { id: "c20", s: "11.6", term: "Sales promotion", def: "A short-term incentive to buy, stock, or sell a product now. Advertising gives a reason to buy; promotion gives a reason to buy today." },
+    { id: "c21", s: "11.6", term: "Consumer, trade, business promotions", def: "Aimed at final buyers, at resellers, and at business buyers and the company's own sellers." },
+    { id: "c22", s: "11.6", term: "Coupon; rebate; premium; bonus pack", def: "A coupon gives a price cut at purchase; a rebate refunds part of the price after purchase; a premium is a free or cheap item with purchase; a bonus pack gives more product for the same price." },
+    { id: "c23", s: "11.6", term: "Contest vs. sweepstakes", def: "A contest is won by skill; a sweepstakes by chance, with a free way to enter." },
+    { id: "c24", s: "11.6", term: "Point-of-purchase display", def: "A display where the sale happens, such as an end-aisle stand." },
+    { id: "c25", s: "11.6", term: "Trade allowance; slotting fee; spiff", def: "Allowances: price cuts per case for a period. Slotting fees: payments for a new product's shelf space. Spiffs: payments to retail salespeople for selling a brand." },
+    { id: "c26", s: "11.6", term: "Pass-through; forward buying", def: "Pass-through is the share of a trade discount retailers pass to shoppers. Forward buying is stocking up during a deal to sell later at full price." },
+    { id: "c27", s: "11.7", term: "Cooling-Off Rule", def: "Gives buyers three business days to cancel sales of $25 or more made at their home, or $130 or more at a seller's temporary location." },
+    { id: "c28", s: "11.7", term: "Commercial bribery", def: "Offering or accepting a benefit, without the employer's consent, to influence how an employee or agent acts for the employer. A crime in Texas." },
+    { id: "c29", s: "11.7", term: "Foreign Corrupt Practices Act", def: "Bars offering anything of value to a foreign official to win or keep business, and requires accurate company books." },
+    { id: "c30", s: "11.7", term: "Lottery; \"no purchase necessary\"", def: "A promotion with prize, chance, and consideration is a lottery. Sweepstakes remove consideration with a free way to enter at equal odds." },
+    { id: "c31", s: "11.7", term: "Proportionally equal terms", def: "Robinson-Patman requires promotional payments or services to be offered to competing retailers on proportionally equal terms." },
+    { id: "c32", s: "11.7", term: "Bot disclosure", def: "Laws, such as California's since 2019, that bar using a bot to mislead people about its artificial identity to encourage a sale." }
+  ],
+  questions: [
+    { id: "q01", s: "11.1", q: "Where did Marc Benioff start building Salesforce in March 1999?", choices: ["In a garage in Palo Alto", "In a rented one-bedroom apartment in San Francisco", "Inside Oracle's offices", "At Stanford"], a: 1, why: "Benioff was then an executive at Oracle. He persuaded three programmers, Parker Harris, Dave Moellenhoff, and Frank Dominguez, to build the product there." },
+    { id: "q02", s: "11.1", q: "How was Salesforce's product different from the market leader Siebel's?", choices: ["It had more features", "Sales teams reached it through a web browser and paid by the month, instead of buying software and running it on their own servers", "It was free", "It ran only on Apple computers"], a: 1, why: "Salesforce could not match Siebel on features, so it attacked Siebel's model. Oracle bought Siebel in 2006." },
+    { id: "q03", s: "11.1", q: "What is Salesforce's stock ticker symbol, from its 2004 public offering?", choices: ["SFDC", "CRM", "SALE", "CLOUD"], a: 1, why: "Salesforce went public on June 23, 2004, at $11 a share." },
+    { id: "q04", s: "11.1", q: "What did Salesforce open in September 2005?", choices: ["Its first retail store", "AppExchange, a store where other companies sell applications that run on its software", "A hardware division", "A consulting firm"], a: 1, why: "Salesforce then bought its way into neighboring markets: ExactTarget (2013), Tableau (2019), Slack (2021), and Informatica (2025)." },
+    { id: "q05", s: "11.1", q: "What was Agentforce's starting price when it became generally available in October 2024?", choices: ["$2 per conversation", "$2,000 per month", "Free", "$200 per user"], a: 0, why: "Agentforce agents can answer customers, qualify leads, and take actions inside a company's systems." },
+    { id: "q06", s: "11.1", q: "In fiscal 2026, about what share of Salesforce's revenue went to marketing and sales expenses?", choices: ["About 3 percent", "Roughly a third, making selling the company's largest cost", "About 90 percent", "None; it relies on word of mouth"], a: 1, why: "Revenue was $41.5 billion and marketing and sales expenses about $14.3 billion." },
+    { id: "q07", s: "11.5", q: "In Salesforce's 2026 State of Sales survey, about what share of the average seller's time went to actually selling?", choices: ["About 90 percent", "About 40 percent", "About 5 percent", "All of it"], a: 1, why: "The rest went to data entry, research, internal meetings, and other tasks. Salesforce sells tools meant to fix this, so its surveys deserve caution." },
+    { id: "q08", s: "11.7", q: "What does the Foreign Extortion Prevention Act of 2023 add to U.S. anti-bribery law?", choices: ["It repeals the FCPA", "It makes it a crime for foreign officials to demand bribes", "It allows gifts under $1,000", "It covers only Texas"], a: 1, why: "The FCPA (1977) bars offering bribes to foreign officials; the 2023 act reaches the officials who demand them." },
+    { id: "q09", s: "11.7", q: "What happened in the FTC's January 2025 case against PepsiCo?", choices: ["PepsiCo paid $1 billion", "The FTC alleged promotional payments that favored Walmart, then dismissed the case in May 2025", "PepsiCo was barred from Walmart", "It went to the Supreme Court"], a: 1, why: "The case was brought under the Robinson-Patman Act's rules on promotional allowances." },
+    { id: "q10", s: "11.7", q: "In a 2014 letter to Cole Haan, what did the FTC say about contest entries posted on Pinterest?", choices: ["They were illegal lotteries", "They should have been labeled as contest entries, since each post was an endorsement given for a chance at a prize", "They needed a purchase", "They were fine without labels"], a: 1, why: "A sweepstakes that asks entrants to post about a brand turns each post into an endorsement." }
+  ]
+});
