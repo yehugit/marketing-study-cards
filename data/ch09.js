@@ -1,0 +1,61 @@
+/* Chapter 9 study set: Reaching People Directly (e.l.f. Beauty).
+   Written for self-study from the chapter text. These are practice items, not exam or quiz items. */
+registerChapter({
+  id: "ch09",
+  sections: {
+    "9.1": "The company: e.l.f. Beauty",
+    "9.2": "Reaching people one at a time",
+    "9.3": "Social media marketing",
+    "9.4": "Word of mouth and reviews",
+    "9.5": "Search, websites, apps, mobile",
+    "9.6": "Email, text, and mail",
+    "9.7": "Privacy, children, spam, calls"
+  },
+  cards: [
+    { id: "c01", s: "9.2", term: "Direct marketing", def: "Reaching chosen individuals and giving them a way to respond, by mail, phone, email, text, or a link. Named and defined by Lester Wunderman in 1967." },
+    { id: "c02", s: "9.2", term: "Digital marketing", def: "Marketing through internet-connected channels: search, social media, websites, apps, email, and text messages." },
+    { id: "c03", s: "9.2", term: "Addressable, interactive, measurable, social", def: "Four features of direct and digital channels: the firm chooses who receives a message; people can respond; every response leaves a record; customers talk to each other in public." },
+    { id: "c04", s: "9.3", term: "Social media marketing", def: "Using social platforms to build relationships with customers: content, creators, communities, and listening." },
+    { id: "c05", s: "9.3", term: "Organic reach; feed algorithm", def: "Organic reach is the number of people who see a brand's unpaid posts. It depends on a feed algorithm that predicts what each viewer will watch or share, so a brand is building on rented land." },
+    { id: "c06", s: "9.3", term: "Influencer marketing; creator", def: "Paying or partnering with people an audience trusts (creators or influencers) to feature a product." },
+    { id: "c07", s: "9.3", term: "User-generated content", def: "Material made by customers rather than the company: videos, reviews, photos, tutorials, memes." },
+    { id: "c08", s: "9.3", term: "Brand community", def: "A group of customers who gather around a brand to share tips and opinions." },
+    { id: "c09", s: "9.3", term: "Viral content", def: "Content that spreads quickly from person to person. Memorable, rare, and almost impossible to produce on demand." },
+    { id: "c10", s: "9.3", term: "Social listening; sentiment", def: "Monitoring public posts and reviews to learn what people say about a brand. Sentiment scores whether each post is positive, negative, or neutral." },
+    { id: "c11", s: "9.4", term: "Word of mouth", def: "Information about a product passed from one customer to another. Persuasive because the source has nothing to sell." },
+    { id: "c12", s: "9.4", term: "Referral; referral program", def: "A referral is a recommendation from a current customer that brings in a new one. A referral program rewards customers for bringing friends." },
+    { id: "c13", s: "9.4", term: "Online reviews", def: "Customers' public evaluations of a product, usually a star rating plus comments." },
+    { id: "c14", s: "9.4", term: "Herding in ratings", def: "Early positive ratings breed more positive ratings, so an average reflects the order of ratings, not only quality." },
+    { id: "c15", s: "9.4", term: "Fake reviews", def: "Reviews bought or written by people who did not honestly use the product. They mislead buyers and break platform rules and federal law." },
+    { id: "c16", s: "9.5", term: "Search engine optimization", def: "Improving a website so it appears higher in a search engine's unpaid (organic) results." },
+    { id: "c17", s: "9.5", term: "Conversion funnel", def: "The share of visitors who move from one step to the next: arriving, viewing, adding to cart, buying." },
+    { id: "c18", s: "9.5", term: "Mobile marketing", def: "Reaching people on their phones through apps, mobile web, texts, alerts, mobile payments, and location-based offers." },
+    { id: "c19", s: "9.5", term: "Generative engine optimization", def: "Work to make sure AI answers mention a brand, and correctly." },
+    { id: "c20", s: "9.6", term: "Email marketing", def: "Commercial messages sent by email to a list. Cheap, easy to personalize, easy to test." },
+    { id: "c21", s: "9.6", term: "Permission marketing", def: "Sending messages only to people who have agreed to receive them (Seth Godin, 1999)." },
+    { id: "c22", s: "9.6", term: "Spam", def: "Unwanted bulk commercial messages." },
+    { id: "c23", s: "9.6", term: "Triggered email", def: "An email sent automatically after an action, such as an abandoned cart, a purchase, or a birthday." },
+    { id: "c24", s: "9.6", term: "Text message marketing; direct mail", def: "Texts are read quickly and feel intrusive when unwanted. Direct mail is printed material sent to a household: costly per piece but less crowded than an inbox." },
+    { id: "c25", s: "9.6", term: "Holdout group", def: "Customers chosen at random who do not receive a message, so the message's real effect can be measured." },
+    { id: "c26", s: "9.7", term: "Opt-in vs. opt-out", def: "Opt-in: permission first. Opt-out: messages allowed until the person asks to stop. U.S. email law is opt-out." },
+    { id: "c27", s: "9.7", term: "CAN-SPAM Act", def: "Commercial email must not mislead, must say it is an ad, must give a physical address, and must honor opt-outs within 10 business days." },
+    { id: "c28", s: "9.7", term: "TCPA; Do Not Call Registry", def: "Automated marketing calls and texts need prior written consent. People can block most telemarketing calls through the National Do Not Call Registry." },
+    { id: "c29", s: "9.7", term: "COPPA", def: "Sites, apps, and games aimed at children under 13, or that knowingly collect their data, need verifiable parental consent first." }
+  ],
+  questions: [
+    { id: "q01", s: "9.1", q: "What does the name e.l.f. stand for?", choices: ["Every Low Fee", "Eyes, lips, face", "Easy, light, fun", "Elegant looks forever"], a: 1, why: "Joseph Shamah, a 23-year-old NYU business student, and Scott Vincent Borba started the company in June 2004 with 13 products." },
+    { id: "q02", s: "9.1", q: "What happened to e.l.f.'s net sales in 2018, after it went public in 2016?", choices: ["They doubled", "They fell 1 percent, to $267 million", "They rose 25 percent", "They passed $1 billion"], a: 1, why: "Brands built around celebrities and influencers, such as Kylie Cosmetics and Huda Beauty, and digital newcomers such as Glossier were taking the attention e.l.f. had once owned online." },
+    { id: "q03", s: "9.1", q: "What did e.l.f. become the first beauty brand to do on Roblox in 2024?", choices: ["Hold a concert", "Sell a physical product inside a game", "Open a virtual store for children under 10", "Ban other brands"], a: 1, why: "Its game, e.l.f. UP!, launched in November 2023. The store was limited to U.S. players 13 and older." },
+    { id: "q04", s: "9.1", q: "Why did e.l.f. close its August 2025 mock law-firm campaign within days?", choices: ["It ran out of budget", "Many of its mostly young, female followers objected to a comedian in the campaign, and creators called for a boycott", "A court ordered it", "The ads were too expensive"], a: 1, why: "e.l.f. posted that it had \"missed the mark\" with its community. A brand that depends on its community for ideas and free promotion also answers to it." },
+    { id: "q05", s: "9.1", q: "Which skin-care brand did e.l.f. agree to buy in May 2025 for up to $1 billion?", choices: ["Glossier", "rhode, founded by Hailey Bieber", "Kylie Cosmetics", "Huda Beauty"], a: 1, why: "e.l.f. had bought the skin-care brand Naturium in 2023. Both brands grew the same way e.l.f. did." },
+    { id: "q06", s: "9.1", q: "Why did e.l.f. raise prices by $1 across its products from August 1, 2025?", choices: ["To fund a TV campaign", "Inflation and tariffs; most of its products were made in China", "To match Target's prices", "To pay for new stores"], a: 1, why: "It was announced a few days before the rhode deal." },
+    { id: "q07", s: "9.1", q: "How large was e.l.f.'s Beauty Squad loyalty program in fiscal 2026, and how much did it matter?", choices: ["About 600 members", "About 6.3 million members, who made about 80 percent of sales on e.l.f.'s own website and app", "About 63 million members, with few sales", "It had been shut down"], a: 1, why: "In the same year e.l.f. spent about 24 percent of net sales on marketing and digital work." },
+    { id: "q08", s: "9.5", q: "In Pew Research Center's study of 2025 Google searches, how often did users click a regular search result when an AI summary appeared?", choices: ["In 8 percent of visits, compared with 15 percent with no summary", "In 50 percent of visits", "More often than without a summary", "Never"], a: 0, why: "They clicked a link inside the summary itself in just 1 percent of visits. Google disputed the methods." },
+    { id: "q09", s: "9.5", q: "Viewers can now buy products inside TikTok, Instagram, and YouTube without leaving the app. What does that change?", choices: ["It makes social media ads illegal", "It shortens the path from seeing a product in a video to buying it", "It stops creators from posting", "It removes the need for a website"], a: 1, why: "Social platforms have become stores as well as media." },
+    { id: "q10", s: "9.7", q: "What is the maximum civil penalty the FTC puts on each email that breaks the CAN-SPAM Act?", choices: ["$5", "$530", "$53,088", "There is no penalty"], a: 2, why: "The figure is the FTC's stated maximum per email, which is why a careless mass email can be very costly." },
+    { id: "q11", s: "9.7", q: "In February 2024, what did the Federal Communications Commission rule about AI-generated voices in marketing calls?", choices: ["They are banned outright", "They count as artificial voices under the federal telephone law", "They are exempt from all rules", "They may be used only at night"], a: 1, why: "The ruling closed a gap as AI voice tools spread: a cloned or synthetic voice is treated like any other artificial voice." },
+    { id: "q12", s: "9.7", q: "What did Texas Senate Bill 140, effective September 1, 2025, change?", choices: ["It banned email marketing", "Marketing texts now count as telephone solicitations, and consumers can sue under the Texas Deceptive Trade Practices Act", "It allowed robocalls", "It required all ads to be in Spanish"], a: 1, why: "A Houston business texting promotions to people who never agreed can face lawsuits from the recipients." },
+    { id: "q13", s: "9.7", q: "What did the COPPA amendments with an April 22, 2026, compliance date add?", choices: ["A ban on all children's apps", "Separate parental consent to share children's data for targeted ads, limits on keeping data, and biometric data in the definition of personal information", "Permission to collect data from children without consent", "A rule only for television"], a: 1, why: "A homework app for elementary students cannot pass children's data to an ad network without a parent's separate consent." },
+    { id: "q14", s: "9.7", q: "What does the Texas App Store Accountability Act (Senate Bill 2420) require?", choices: ["Apps must be free", "App stores must verify users' ages and get a parent's consent before minors download apps or make in-app purchases", "Apps must be made in Texas", "Apps may not show ads"], a: 1, why: "A federal judge blocked the law in December 2025; an appeals court let it take effect in June 2026 while the challenge continues." }
+  ]
+});
