@@ -3,5 +3,6 @@
 window.CHAPTERS = [
   { id: "ch01", number: 1, title: "What Is Marketing", company: "Netflix", file: "data/ch01.js" },
   { id: "ch02", number: 2, title: "How People and Organizations Buy", company: "Costco", file: "data/ch02.js" },
-  { id: "ch03", number: 3, title: "Learning from Evidence", company: "Duolingo", file: "data/ch03.js" }
+  { id: "ch03", number: 3, title: "Learning from Evidence", company: "Duolingo", file: "data/ch03.js" },
+  { id: "ch04", number: 4, title: "The Market Around You", company: "McDonald's", file: "data/ch04.js" }
 ];

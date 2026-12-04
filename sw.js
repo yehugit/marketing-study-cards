@@ -1,6 +1,6 @@
 /* Offline cache. Bump VERSION whenever any file changes so phones pick up the update. */
-const VERSION = "study-cards-v4";
-const FILES = ["./", "index.html", "manifest.webmanifest", "data/chapters.js", "data/ch01.js", "data/ch02.js", "data/ch03.js",
+const VERSION = "study-cards-v5";
+const FILES = ["./", "index.html", "manifest.webmanifest", "data/chapters.js", "data/ch01.js", "data/ch02.js", "data/ch03.js", "data/ch04.js",
   "icons/icon-180.png", "icons/icon-192.png", "icons/icon-512.png"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES))); self.skipWaiting(); });
 self.addEventListener("activate", e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== VERSION).map(k => caches.delete(k))))); self.clients.claim(); });
