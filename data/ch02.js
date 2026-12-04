@@ -1,0 +1,49 @@
+/* Chapter 2 study set: How People and Organizations Buy (Costco).
+   Written for self-study from the chapter text. These are practice items, not exam or quiz items. */
+registerChapter({
+  id: "ch02",
+  sections: {
+    "2.1": "The company: Costco",
+    "2.2": "What buying involves",
+    "2.3": "How choices get made",
+    "2.4": "Learning from experience and others",
+    "2.5": "How organizations buy"
+  },
+  cards: [
+    { id: "c01", s: "2.2", term: "Consumer behavior", def: "The study of how people, groups, and organizations choose, buy, use, and dispose of goods and services. It reaches past the moment of purchase." },
+    { id: "c02", s: "2.2", term: "Buyer decision process (five steps)", def: "Need recognition, information search, evaluation of alternatives, purchase, and post-purchase evaluation. A useful checklist, but real purchases often skip or compress steps.", ex: "Traced back to Dewey's steps of solving a problem." },
+    { id: "c03", s: "2.2", term: "Consideration set", def: "The small group of options a buyer seriously weighs before choosing, usually two to five. Named by Wright and Barbour.", ex: "The first contest is to be considered." },
+    { id: "c04", s: "2.2", term: "Choice set", def: "The few finalists a buyer compares closely after narrowing the consideration set." },
+    { id: "c05", s: "2.2", term: "Involvement", def: "The degree of personal importance a purchase has. Buyers think harder when a purchase is expensive, infrequent, risky, or says something about who they are.", ex: "A first espresso machine is high involvement; the pods that refill it are low." },
+    { id: "c06", s: "2.3", term: "Bounded rationality", def: "Simon's idea that people make sensible choices within limits of time, attention, and information, searching until an option is good enough rather than best." },
+    { id: "c07", s: "2.3", term: "Optimal stopping", def: "Keep searching only while the expected gain from one more look is worth its cost. When searching costs time, stopping at good enough is often smart." },
+    { id: "c08", s: "2.3", term: "Heuristics", def: "Mental shortcuts that give a quick and usually decent answer, but also lead to predictable errors (Tversky and Kahneman).", ex: "Buying the brand bought last time, picking the middle-priced option, trusting the store." },
+    { id: "c09", s: "2.3", term: "Reference price", def: "A price a buyer expects or remembers (the last price paid, a rival's price, a printed regular price) against which a price is judged." },
+    { id: "c10", s: "2.3", term: "Mental accounting", def: "Sorting money into separate mental budgets and treating it differently depending on which budget it sits in (Thaler)." },
+    { id: "c11", s: "2.3", term: "Sunk cost", def: "Money already spent that cannot be recovered whatever you do next. In strict terms it should not affect decisions, but it does." },
+    { id: "c12", s: "2.3", term: "Payment depreciation", def: "The way the pull of a past payment fades over time (Gourville and Soman). Use tends to jump right after paying, then tail off." },
+    { id: "c13", s: "2.3", term: "Break-even", def: "The level of activity at which the gain just covers a fixed cost: fixed cost ÷ gain per unit." },
+    { id: "c14", s: "2.3", term: "Choice overload", def: "Shoppers facing too many options freeze and buy nothing. Real but conditional: near zero on average, stronger when options are hard to compare, the task is hard, buyers are unsure, or they want to minimize effort." },
+    { id: "c15", s: "2.4", term: "Endowment effect", def: "The tendency to value something more simply because you own it. List found it weaker among experienced traders." },
+    { id: "c16", s: "2.4", term: "Herd behavior", def: "Individuals in a group acting alike without anyone directing them. In buying, choosing something partly because others chose it." },
+    { id: "c17", s: "2.4", term: "Informational cascade", def: "People choosing one after another stop using their own information and simply follow those before them, so a crowd can end up behind a poor choice." },
+    { id: "c18", s: "2.5", term: "Business market (B2B)", def: "Organizations that buy goods and services to make other products, to resell, or to run their operations. Selling to them is business-to-business marketing." },
+    { id: "c19", s: "2.5", term: "Derived demand", def: "Demand for a good or service that comes from the demand for something else it helps produce (Marshall). Business marketers study their customers' customers." },
+    { id: "c20", s: "2.5", term: "Buying center", def: "Everyone in an organization who takes part in a purchase decision. Roles: users, influencers, buyers, deciders, gatekeepers.", ex: "Roles are jobs in a decision, not job titles; one person can play several." },
+    { id: "c21", s: "2.5", term: "Buying-center roles", def: "Users work with what is bought. Influencers shape requirements. Buyers choose suppliers and negotiate. Deciders have the final say. Gatekeepers control what information and which salespeople reach the others." },
+    { id: "c22", s: "2.5", term: "Straight rebuy, modified rebuy, new task", def: "Straight rebuy: reorder the same thing from the same supplier on the same terms. Modified rebuy: reopen part of the decision. New task: buy something for the first time." },
+    { id: "c23", s: "2.5", term: "Business vs. consumer buying", def: "Business buyers use the same shortcuts as everyone else. What differs is accountability: purchases are written down, compared against stated requirements, and reviewed afterward." }
+  ],
+  questions: [
+    { id: "q06", s: "2.2", q: "In the AI Now box, sellers on a price search engine for computer parts made prices harder to compare. What is this practice called?", choices: ["Herding", "Obfuscation", "Mental accounting", "Optimal stopping"], a: 1, why: "Ellison and Ellison documented obfuscation: practices that make prices harder to compare when shopbots make comparison easy." },
+    { id: "q20", s: "2.1", q: "Costco's roots go back to the first Price Club, opened in San Diego in 1976. Who was that warehouse originally aimed at?", choices: ["Small business owners buying supplies", "Retirees on fixed incomes", "College students", "Restaurant chains only"], a: 0, why: "Sol Price and his son Robert opened Price Club for small business owners, who paid a yearly fee to buy supplies near wholesale prices. Households came later and now hold most memberships." },
+    { id: "q21", s: "2.1", q: "Where and when did the first Costco warehouse open?", choices: ["San Diego, 1976", "Seattle, 1983", "Kirkland, Washington, 1995", "Issaquah, Washington, 1997"], a: 1, why: "Jim Sinegal and Jeffrey Brotman opened the first Costco in Seattle on September 15, 1983. Costco merged with Price Club in 1993 and went back to the Costco name in 1997." },
+    { id: "q22", s: "2.1", q: "About how many distinct products does a typical Costco warehouse carry, compared with roughly 140,000 at a Walmart Supercenter?", choices: ["About 370", "About 3,700", "About 14,000", "About 37,000"], a: 1, why: "A warehouse carries about 3,700 items, against roughly 140,000 at a Walmart Supercenter, often in one size and usually a large one." },
+    { id: "q23", s: "2.1", q: "What markup limits does Costco set?", choices: ["No markup on anything", "14 percent over cost on regular items and 15 percent on its own brand", "50 percent on everything", "Whatever the supplier suggests"], a: 1, why: "Costco caps markups at 14 percent over cost on regular items and 15 percent on Kirkland Signature." },
+    { id: "q24", s: "2.1", q: "Kirkland Signature, Costco's own brand, is named after what?", choices: ["Its founder's family", "The town in Washington where Costco once had its headquarters", "A supplier it bought", "A famous chef"], a: 1, why: "Kirkland Signature launched in 1995 and is named for Kirkland, Washington, Costco's former headquarters town. It now brings in about a third of Costco's sales." },
+    { id: "q25", s: "2.2", q: "When comparison websites for term life insurance spread in the 1990s, what happened to prices?", choices: ["They rose 8 to 15 percent", "They fell 8 to 15 percent", "They did not change", "They doubled"], a: 1, why: "Brown and Goolsbee found that comparison sites cut term life prices by 8 to 15 percent, an early sign of what easy price comparison can do." },
+    { id: "q26", s: "2.2", q: "Shopbot users buying books could see every price, yet many still paid more at certain retailers. Which ones?", choices: ["Retailers with well-known brands they trusted to deliver", "The retailer listed last", "Retailers with the fewest titles", "Retailers outside the U.S."], a: 0, why: "Smith and Brynjolfsson found shopbot users paid more to buy from well-known brands. Trust in delivery was worth something even when comparing prices was free." },
+    { id: "q27", s: "2.2", q: "In the 2026 survey in the AI Now box, how did shoppers feel about letting AI spend money for them?", choices: ["Most would let AI spend without limits", "31 percent would allow no autonomous AI spending, and the median cap was $50", "No one had used AI for shopping", "Almost all wanted AI to handle large purchases"], a: 1, why: "About 78 percent had used AI to help with a shopping decision, but far fewer would let it spend: 31 percent would allow none, and the median cap was $50." },
+    { id: "q28", s: "2.2", q: "According to the chapter, what does AI mostly shape for now in shopping?", choices: ["The final price paid", "The consideration set, since the short list an assistant returns is often the list a shopper weighs", "The store's markup", "The product's warranty"], a: 1, why: "An option the assistant leaves out is never compared. The power to decide which options buyers consider is moving from the shelf to software." }
+  ]
+});
