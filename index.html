@@ -150,7 +150,7 @@ function loadChapter(id){
   s.onerror = () => { app.innerHTML = '<p class="warn">This chapter could not be loaded.</p>'; };
   document.body.appendChild(s);
 }
-$("#chap").innerHTML = CHAPTERS.map(c => `<option value="${esc(c.id)}">Chapter ${c.number}: ${esc(c.company)}</option>`).join("");
+$("#chap").innerHTML = CHAPTERS.map(c => `<option value="${esc(c.id)}">${c.label ? esc(c.label) : "Chapter " + c.number}: ${esc(c.company)}</option>`).join("");
 $("#chap").value = S.chap || CHAPTERS[0].id;
 $("#chap").onchange = e => loadChapter(e.target.value);
 

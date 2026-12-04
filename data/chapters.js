@@ -12,5 +12,6 @@ window.CHAPTERS = [
   { id: "ch09", number: 9, title: "Reaching People Directly", company: "e.l.f. Beauty", file: "data/ch09.js" },
   { id: "ch10", number: 10, title: "Getting There", company: "Amazon", file: "data/ch10.js" },
   { id: "ch11", number: 11, title: "Making the Sale", company: "Salesforce", file: "data/ch11.js" },
-  { id: "ch12", number: 12, title: "Keeping Customers", company: "Starbucks", file: "data/ch12.js" }
+  { id: "ch12", number: 12, title: "Keeping Customers", company: "Starbucks", file: "data/ch12.js" },
+  { id: "ch13", number: 13, label: "Closing", title: "Marketing That Lasts", company: "Patagonia", file: "data/ch13.js" }
 ];
